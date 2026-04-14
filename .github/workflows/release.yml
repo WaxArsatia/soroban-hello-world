@@ -14,5 +14,6 @@ jobs:
     uses: stellar-expert/soroban-build-workflow/.github/workflows/release.yml@main
     with:
       release_name: ${{ github.ref_name }}
+      package: "hello-world"
     secrets:
       release_token: ${{ secrets.GITHUB_TOKEN }}
